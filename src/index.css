@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BO2 Sound Studio — Black Ops Theme
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@theme {
+  --font-heading: "Rajdhani", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* COD Black Ops Color Palette */
+  --color-bo-black: #0a0a0a;
+  --color-bo-darker: #111111;
+  --color-bo-dark: #1a1a1a;
+  --color-bo-mid: #252525;
+  --color-bo-light: #333333;
+  --color-bo-lighter: #444444;
+  --color-bo-border: #2a2a2a;
+
+  --color-bo-orange: #ff6a00;
+  --color-bo-orange-dark: #cc5500;
+  --color-bo-orange-glow: #ff8c33;
+  --color-bo-amber: #f59e0b;
+
+  --color-bo-green: #22c55e;
+  --color-bo-red: #ef4444;
+  --color-bo-blue: #3b82f6;
+  --color-bo-cyan: #06b6d4;
+
+  --color-bo-text: #e5e5e5;
+  --color-bo-text-dim: #888888;
+  --color-bo-text-muted: #555555;
+}
+
+/* ═══ Base Styles ═══ */
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bo-black);
+  color: var(--color-bo-text);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ═══ Scrollbar (military dark) ═══ */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bo-darker);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-bo-lighter);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bo-orange);
+}
+
+/* ═══ Table Row Selection ═══ */
+
+.row-selected {
+  background: linear-gradient(90deg, rgba(255, 106, 0, 0.15) 0%, rgba(255, 106, 0, 0.05) 100%) !important;
+  border-left: 3px solid var(--color-bo-orange) !important;
+}
+
+.row-modified {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.1) 0%, transparent 100%) !important;
+}
+
+/* ═══ Glow Effects ═══ */
+
+.glow-orange {
+  box-shadow: 0 0 20px rgba(255, 106, 0, 0.3), 0 0 40px rgba(255, 106, 0, 0.1);
+}
+
+.glow-text-orange {
+  text-shadow: 0 0 10px rgba(255, 106, 0, 0.5);
+}
+
+/* ═══ Military corner accents ═══ */
+
+.corner-accent {
+  position: relative;
+}
+.corner-accent::before,
+.corner-accent::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: var(--color-bo-orange);
+}
+.corner-accent::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid;
+  border-left: 2px solid;
+}
+.corner-accent::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid;
+  border-right: 2px solid;
+}
+
+/* ═══ Drop zone animation ═══ */
+
+@keyframes dropzone-pulse {
+  0%, 100% { border-color: var(--color-bo-orange); opacity: 0.6; }
+  50% { border-color: var(--color-bo-orange-glow); opacity: 1; }
+}
+
+.dropzone-active {
+  animation: dropzone-pulse 1.5s ease-in-out infinite;
+}
+
+/* ═══ Scan line effect ═══ */
+
+.scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+}

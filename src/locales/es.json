@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "AUDIO TOOLS",
+    "noFile": "Sin archivo cargado",
+    "entries": "{{count}} entradas",
+    "open": "ABRIR",
+    "save": "GUARDAR",
+    "saveAs": "GUARDAR COMO",
+    "batchReplace": "REEMPLAZAR ({{count}})",
+    "batchExport": "EXPORTAR ({{count}})",
+    "fixMd5": "Corregir MD5"
+  },
+  "table": {
+    "col": {
+      "check": "#",
+      "index": "N°",
+      "id": "Identificador",
+      "format": "Formato",
+      "name": "Nombre",
+      "size": "Tamaño",
+      "offset": "Offset",
+      "duration": "Duración",
+      "sampleRate": "Sample Rate",
+      "channels": "Canales",
+      "loop": "Loop",
+      "checksum": "Checksum"
+    },
+    "shortName": "Nombre corto",
+    "fullName": "Nombre completo",
+    "noEntries": "No hay entradas cargadas"
+  },
+  "contextMenu": {
+    "play": "Reproducir",
+    "replaceSingle": "Reemplazar audio",
+    "export": "Exportar audio"
+  },
+  "statusBar": {
+    "processing": "Procesando...",
+    "entries": "{{count}} entradas • {{version}}"
+  },
+  "player": {
+    "playing": "REPRODUCIENDO #{{index}}"
+  },
+  "settings": {
+    "title": "CONFIGURACIÓN",
+    "ffmpegSection": "CODEC FFMPEG",
+    "ffmpegFound": "FFmpeg detectado ✓",
+    "ffmpegNotFound": "FFmpeg no encontrado",
+    "ffmpegChecking": "Verificando...",
+    "ffmpegHint": "Si FFmpeg no se detecta, selecciona una ruta personalizada a ffmpeg.exe.",
+    "ffmpegSelectPath": "Seleccionar ruta FFmpeg",
+    "writeModeSection": "MODO DE GUARDADO",
+    "recalculate": "Recalculate",
+    "recalculateDesc": "Recalcula offsets, tamaños y checksums al guardar. Comportamiento original del programa en C#.",
+    "recalculateTag": "RECOMENDADO",
+    "inplace": "In-Place",
+    "inplaceDesc": "Mantiene offsets originales. Rellena con ceros si el nuevo audio es más pequeño.",
+    "inplaceTag": "EXPERIMENTAL",
+    "musicSection": "MÚSICA DE FONDO",
+    "musicPlay": "Reproducir música",
+    "musicPause": "PAUSAR",
+    "musicResume": "REANUDAR",
+    "musicVolume": "Volumen",
+    "language": "IDIOMA",
+    "close": "CERRAR"
+  },
+  "toast": {
+    "saved": "Banco guardado exitosamente",
+    "saveError": "Error al guardar: {{error}}",
+    "exportedSingle": "Audio exportado: {{name}}",
+    "exportedBatch": "{{count}} archivo(s) exportado(s) exitosamente",
+    "exportError": "Error al exportar: {{error}}",
+    "replacedSingle": "Audio #{{index}} reemplazado con éxito",
+    "replaceError": "Error al reemplazar audio: {{error}}",
+    "batchSuccess": "Batch exitoso: {{count}} audios reemplazados. {{warnings}}",
+    "batchError": "Error en reemplazo por lotes: {{error}}",
+    "batchCountMismatch": "Archivos ({{files}}) no coinciden con entradas seleccionadas ({{entries}})"
+  },
+  "welcome": {
+    "title": "Audio Tools",
+    "subtitle": "Herramienta de edición de audio para modding",
+    "open": "Abrir archivo .sabs / .sabl"
+  },
+  "dialogs": {
+    "openBank": "Abrir archivo de audio",
+    "saveBank": "Guardar archivo de audio",
+    "exportEntry": "Exportar audio",
+    "exportBatch": "Seleccionar carpeta de destino",
+    "replaceSingle": "Seleccionar archivo de audio",
+    "replaceBatch": "Seleccionar {{count}} archivos de audio (en orden)",
+    "ffmpegPath": "Seleccionar binario de FFmpeg",
+    "filterAll": "Todos los archivos",
+    "filterAudio": "Audio",
+    "filterExecutable": "Ejecutable"
+  }
+}
